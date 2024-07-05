@@ -77,7 +77,7 @@ You can also use the admin panel to add, remove, and view blacklist. This is, as
 
 There is a way to add ephemeral backgrounds to the cards. Think about spooky collectibles or a christmas event.
 
-## How to create ephemeral events (spooky or winter countryballs from Ballsdex)
+## How to create ephemeral events (spooky or winter collectibles)
 
 1. Go to the special events tab
 2. Click to create an event
@@ -103,7 +103,7 @@ If you're hosting this on your personal computer : **don't**.
 
 Opening your local traffic to the internet is incredibly risky, opening you to all kinds of security breaches. Not just you, but your entire family. If you don't have a domain name, you'll also be forced to openly share your IP address. And if you don't configure secure networking, that's opening your PC to even more potential viruses and security breaches.
 
-You get me, just don't do it *unless* you're hosting Ballsdex on a server, or you really know what you're doing.
+You get me, just don't do it *unless* you're hosting KirboDex on a server, or you really know what you're doing.
 
 I will not be providing instructions, as I consider this way too risky for the average user. Once the admin panel is running on port 8000, the rest is out of scope of the bot, and you should be able to learn about networking and see how to share that outside.
 
