@@ -1,4 +1,6 @@
-# NOTE: NEVER change the file names. That will break the bot.
+# NOTE 
+
+> NEVER change the file names. That will break the bot.
 
 # Commands display in /commands
 When setting the collectible name and bot name while configuring, it doesn't change the slash commands' names when you do `/commands` though. So that's what you should change. So in GitHub, search "kirbo" and replace all mentions of kirbo with your collectible name.
