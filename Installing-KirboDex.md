@@ -2,6 +2,8 @@
 
 If you ever want to run your own KirboDex instance, you ***MUST*** note that you will be hosting a __self-hosted__ bot. This means you have to maintain it, take care of it and host it yourself. Also note that since it's a self-hosted bot, you will have to find a hosting service if you ever want to make it online 24/7.
 
+<hr>
+
 # 1. Install requirements
 
 You need to install [Docker](https://www.docker.com/products/docker-desktop/) and [git](https://git-scm.com/downloads) on your computer.
