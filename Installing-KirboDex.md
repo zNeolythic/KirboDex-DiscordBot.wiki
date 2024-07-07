@@ -222,9 +222,21 @@ Now we should be ready for the next part.
 
 Just hit `Ctrl+C`.
 
-# 7. Updating your bot
+# 7. Adding custom changes to your bot
 
 If you ever change the code of the files of the bot, follow the steps below to commit the changes.
 
 1. Build the code with `docker compose build`
 2. Reboot with `docker compose down` then `docker compose up`
+
+# 8. Updating the bot
+
+Note: this only works for git installs. If you installed KirboDex using a downloaded zip file, [migrate to a git install now](https://github.com/laggron42/BallsDex-DiscordBot/wiki/Migrating-to-a-git-install).
+
+1. Open a command prompt and navigate to the bot's folder
+   - **Windows:** Open the folder, then in the explorer's navigation bar, write "powershell"
+   - **macOS/Linux:** Open the terminal and use `cd <folder>` to navigate (for instance `cd Desktop/KirboDex-DiscordBot`)
+2. Run `git pull` and wait for the changes to be pulled.
+   - If you encounter an error, which may happen when you're editing the source files, run `git reset --hard HEAD` to reset all changes done, then run `git pull` again.
+
+Next, **follow [step 7](https://github.com/zNeolythic/KirboDex-DiscordBot/wiki/Installing-KirboDex/_edit#7-adding-custom-changes-to-your-bot)**.
