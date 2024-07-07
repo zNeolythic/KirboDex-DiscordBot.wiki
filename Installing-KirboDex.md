@@ -202,7 +202,7 @@ prometheus:
 
 Now we should be ready for the next part.
 
-# 6. Run the bot
+## 6. Run the bot
 
 1. Open a command prompt and navigate to the bot's folder
    - **Windows:** Open the folder, then in the explorer's navigation bar, write "powershell"
@@ -222,14 +222,14 @@ Now we should be ready for the next part.
 
 Just hit `Ctrl+C`.
 
-# 7. Adding custom changes to your bot
+## 7. Adding custom changes to your bot
 
 If you ever change the code of the files of the bot, follow the steps below to commit the changes.
 
 1. Build the code with `docker compose build`
 2. Reboot with `docker compose down` then `docker compose up`
 
-# 8. Updating the bot
+## 8. Updating the bot
 
 Note: this only works for git installs. If you installed KirboDex using a downloaded zip file, [migrate to a git install now](https://github.com/laggron42/BallsDex-DiscordBot/wiki/Migrating-to-a-git-install).
 
