@@ -10,7 +10,7 @@ Go to http://localhost:8000/admin/init to create your first user, then login usi
 
 > You will be disconnected after some time for security reasons. When this happens, you'll be seeing 401 errors. To fix it, click the empty profile picture at the top right corner, then click logout.
 
-# Creating balls
+# Creating kirbos
 
 To create your first collectible, go to the "Ball" tab, then click the "Create" button. You'll be greeted with this:
 
@@ -33,7 +33,7 @@ Let's go fill the values
   > While not required, it's a good practice to only set rarities between 0 and 1, 1 being the most common and 0 the most rare.
 
 - `Enabled` is a toggle for enabling or disabling this collectible to the public. Disabled collectibles do not appear in `/completion` and cannot spawn, but they can be spawned or given manually with `/admin`.
-- `Emoji ID` is for the custom emoji placed next to the ball when displayed. Obtaining an emoji ID is tricky:
+- `Emoji ID` is for the custom emoji placed next to the kirbo when displayed. Obtaining an emoji ID is tricky:
 
   1. Type an emoji in the chat bar
 
@@ -59,7 +59,7 @@ Let's go fill the values
 
 Now click `save`, you just added your first collectible!
 
-**When editing the balls from the admin panel, the owner of the bot must type `k.reloadcache` to apply the effects onto the bot!**
+**When editing the kirbos from the admin panel, the owner of the bot must type `k.reloadcache` to apply the effects onto the bot!**
 
 You can preview its card by going in the list of collectibles, then clicking Actions > Generate card
 
@@ -90,7 +90,7 @@ There is a way to add ephemeral backgrounds to the cards. Think about spooky col
 
 ## How to trick the system for unique backgrounds
 
-We also have boss backgrounds, and a special reichtangle background from Ballsdex. These are just special events tricked so that they never happen.
+We also have boss backgrounds, and a special reichtangle background from KirboDex. These are just special events tricked so that they never happen.
 
 1. Create an event like described above
 2. Set a rarity of 0
